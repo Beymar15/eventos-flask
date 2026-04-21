@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Formulario de inscripción</h2>
+
+<form method="POST">
+    <input class="form-control" name="nombre" placeholder="Nombre"><br>
+    <input class="form-control" name="email" placeholder="Email"><br>
+    <input class="form-control" name="telefono" placeholder="Teléfono"><br>
+
+    <button class="btn btn-success">Enviar</button>
+</form>
+{% endblock %}

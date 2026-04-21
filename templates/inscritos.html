@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Lista de inscritos</h2>
+
+<ul class="list-group">
+    {% for i in inscritos %}
+        <li class="list-group-item">
+            {{ i.nombre }} - {{ i.email }} - {{ i.telefono }}
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}
